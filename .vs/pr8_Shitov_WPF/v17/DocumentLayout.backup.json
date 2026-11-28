@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\pr8_Shitov_WPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|d:\\pr8_shitov_wpf\\treningwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|solutionrelative:treningwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|d:\\pr8_shitov_wpf\\validationrules\\validationload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|solutionrelative:validationrules\\validationload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|d:\\pr8_shitov_wpf\\validationrules\\validationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|solutionrelative:validationrules\\validationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|d:\\pr8_shitov_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|d:\\pr8_shitov_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|d:\\pr8_shitov_wpf\\validationrules\\validationdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|solutionrelative:validationrules\\validationdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|d:\\pr8_shitov_wpf\\validationrules\\validationduration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|solutionrelative:validationrules\\validationduration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|d:\\pr8_shitov_wpf\\trening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A30AB78A-702F-4647-B83C-6CDDF961F364}|pr8_Shitov_WPF.csproj|solutionrelative:trening.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ValidationDuration.cs",
+              "DocumentMoniker": "D:\\pr8_Shitov_WPF\\ValidationRules\\ValidationDuration.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\ValidationDuration.cs",
+              "ToolTip": "D:\\pr8_Shitov_WPF\\ValidationRules\\ValidationDuration.cs",
+              "RelativeToolTip": "ValidationRules\\ValidationDuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:11:59.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ValidationLoad.cs",
+              "DocumentMoniker": "D:\\pr8_Shitov_WPF\\ValidationRules\\ValidationLoad.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\ValidationLoad.cs",
+              "ToolTip": "D:\\pr8_Shitov_WPF\\ValidationRules\\ValidationLoad.cs",
+              "RelativeToolTip": "ValidationRules\\ValidationLoad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:11:55.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ValidationType.cs",
+              "DocumentMoniker": "D:\\pr8_Shitov_WPF\\ValidationRules\\ValidationType.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\ValidationType.cs",
+              "ToolTip": "D:\\pr8_Shitov_WPF\\ValidationRules\\ValidationType.cs",
+              "RelativeToolTip": "ValidationRules\\ValidationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:11:08.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TreningWindow.xaml",
+              "DocumentMoniker": "D:\\pr8_Shitov_WPF\\TreningWindow.xaml",
+              "RelativeDocumentMoniker": "TreningWindow.xaml",
+              "ToolTip": "D:\\pr8_Shitov_WPF\\TreningWindow.xaml*",
+              "RelativeToolTip": "TreningWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-28T05:29:55.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ValidationDate.cs",
+              "DocumentMoniker": "D:\\pr8_Shitov_WPF\\ValidationRules\\ValidationDate.cs",
+              "RelativeDocumentMoniker": "ValidationRules\\ValidationDate.cs",
+              "ToolTip": "D:\\pr8_Shitov_WPF\\ValidationRules\\ValidationDate.cs",
+              "RelativeToolTip": "ValidationRules\\ValidationDate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T05:47:28.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Trening.cs",
+              "DocumentMoniker": "D:\\pr8_Shitov_WPF\\Trening.cs",
+              "RelativeDocumentMoniker": "Trening.cs",
+              "ToolTip": "D:\\pr8_Shitov_WPF\\Trening.cs",
+              "RelativeToolTip": "Trening.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwEkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T11:51:40.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\pr8_Shitov_WPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\pr8_Shitov_WPF\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-26T11:07:00.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\pr8_Shitov_WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "D:\\pr8_Shitov_WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAADwv4AAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T11:06:57.517Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 513,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
